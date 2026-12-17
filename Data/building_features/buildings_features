@@ -1,0 +1,32 @@
+buildings,year,floor area,seats,opening hours,weekend,restaurant
+Aerodynamics and Propulsion Laboratory,1969,3157,,07:00-22:00,0,0
+Aerospace Engineering (AE),1965,21088,221,07:00-22:00,0,1
+API Hal,1977,0,,,0,0
+Applied Physics (AS),1963,43082,281,08:00-18:00,0,1
+Applied Sciences (AS),2016,32026,215,08:00-18:00,0,1
+Architecture and the Built Environment (Arch),2008,47217,305,08:00-22:00,0,1
+Aula Conference Centre,1966,14086,275,08:00-22:00,0,1
+Bouwcampus,1963,13140,,08:30-17:00,0,1
+Combined Heat and Power Plant (WKC),1957,3633,,,1,0
+D:DREAM hall,2009,66567,,08:00-22:00,0,0
+Delft Aerospace Structures & Materials Laboratory,1967,5130,,07:00-22:00,0,0
+Echo,2022,10144,422,08:00-00:00,1,1
+Education Building 35,1945,5247,,08:00-18:00,0,0
+"Electrical Engineering, Mathematics and Computer Science (EEMCS)",1972,68019,486,08:00-22:00,0,1
+"Faculty of Technology, Policy and Management (TPM)",1999,12440,413,08:00-22:00,0,1
+Green Village,2012,640,,09:00-17:00,0,0
+Hortus Botanicus,1917,0,,10:00-17:00,1,1
+Industrial Catalysis Lab (AS),2018,571,,08:00-18:00,0,0
+Industrial Design Engineering (IO),2004,34325,693,08:00-22:00,0,1
+International Child Centre,2015,9344,,07:30-18:30,0,0
+Logistics and Environment,2024,2763,,08:00-16:30,0,0
+Low-speed Wind Tunnel Laboratory,1952,3851,,07:00-22:00,0,0
+Mathematics & Computer Science (EEMCS),1972,10767,199,08:00-22:00,0,1
+"Mechanical, Maritime and Materials Engineering (3mE)",1955,48536,379,08:00-22:00,0,1
+Pulse,2018,4911,407,08:00-20:30,0,1
+Reactor Institute Delft (AS),1963,16443,,07:30-18:00,0,0
+Robovalley - Robo House,2019,12190,,07:30-18:00,0,0
+SIMONA Research Flight Simulator,2000,951,,07:00-22:00,0,0
+The Fellowship,2009,4795,228,08:00-20:00,0,1
+TU Delft Library,1998,15086,1222,08:00-00:00,1,1
+X,2020,15398,,07:00-00:00,1,1
